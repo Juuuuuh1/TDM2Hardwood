@@ -1,0 +1,9 @@
+# Data stays local: download it with the notebooks, don't commit it
+data/*
+!data/README.md
+*.csv
+# Jupyter / Python clutter
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+.DS_Store

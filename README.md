@@ -1,0 +1,60 @@
+# 🏀 Data Mine → Hardwood
+
+**What I learned in The Data Mine Seminar, applied to the NBA.**
+
+This semester I took The Data Mine Seminar at Purdue. I learned R and Python (pandas),
+how to filter, count and summarize data, how to clean messy data, how to work with
+AI coding assistants critically, and how to build my first regression model.
+I practiced on course datasets about things like airports, Star Wars and Spotify.
+
+To prove to myself that I really learned these skills, and didn't just follow the examples,
+I'm re-applying each one to something I care about: **basketball**.
+
+> This repo contains **no course homework**. Every question, dataset and line of analysis here is my own,
+> built on public NBA data.
+
+## Projects
+
+| # | Project | TDM skill it practices | Status |
+|---|---|---|---|
+| 01 | [The 3-point revolution](projects/01-three-point-revolution/) | Load data, group and average, plot a trend, filter rows | 🟡 Notebook ready, reflection to write |
+| 02 | [Cleaning 75 years of team names](projects/02-cleaning-team-names/) | Finding values that don't belong (`%in%` / `isin` / `~`) | ⚪ Planned |
+| 03 | [Does shooting 3s win games?](projects/03-predicting-wins/) | Train/test split, linear regression, residuals | ⚪ Planned |
+
+## Skills map
+
+| Skill | Where I learned it (TDM) | Where I used it here |
+|---|---|---|
+| Reading data in R and pandas (`read.csv`, `fread`, `pd.read_csv`) | Early seminar projects | 01 |
+| Filtering rows on several conditions | Early seminar projects | 01, 02 |
+| Counting and summarizing (`table`, `value_counts`, `mean`) | Mid-semester projects | 01, 02 |
+| Cleaning: finding values outside an expected list | Data-cleaning project | 02 |
+| Working with AI assistants and checking their code | AI comparison project | All (see notes in each reflection) |
+| Train/test split, regression line, residuals | Intro to ML project | 03 |
+
+Also see the [R ↔ pandas cheat sheet](cheatsheets/r-vs-pandas.md) I built from switching between the two languages all semester.
+
+## Run it yourself
+
+```bash
+pip install -r requirements.txt
+jupyter notebook
+```
+
+The notebooks download data from the NBA's public stats site through the
+[`nba_api`](https://github.com/swar/nba_api) package and save it in `data/`.
+The data isn't committed to this repo.
+
+## Biggest takeaways
+<!-- Fill in at the end of the semester: your top 3 lessons. -->
+1. …
+2. …
+3. …
+
+## What's next
+- [ ] Finish projects 02 and 03
+- [ ] Try a classification model (predict All-Star selections)
+- [ ] Redo one project fully in R
+
+---
+*Data: NBA.com via `nba_api`. Not affiliated with the NBA or The Data Mine.*

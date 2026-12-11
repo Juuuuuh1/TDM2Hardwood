@@ -12,4 +12,6 @@ New Orleans Hornets → Pelicans), and players traded mid-season show up with a 
 `table()` / `value_counts()`. Same idea here: start from a list of the 30 current
 abbreviations and investigate everything else.
 
-**Notebook:** [cleaning_team_names.ipynb](cleaning_team_names.ipynb). Run project 01 first, because this one reuses its downloaded data.
+**Notebooks**
+1. [cleaning_team_names.ipynb](cleaning_team_names.ipynb) (Python). Run project 01 first, because this one reuses its downloaded data.
+2. [cleaning_team_names_R.ipynb](cleaning_team_names_R.ipynb) (**R**, the same project redone fully in R with `data.table`). Run the Python one first, because it saves the files the R version reads. It ends with an "R vs Python: what I noticed" table to fill in.

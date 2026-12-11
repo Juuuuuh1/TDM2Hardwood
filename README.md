@@ -18,7 +18,7 @@ I'm re-applying each one to something I care about: **basketball**.
 | # | Project | TDM skill it practices | Status |
 |---|---|---|---|
 | 01 | [The 3-point revolution](projects/01-three-point-revolution/) | Load data, group and average, plot a trend, filter rows | 🟡 Notebook ready, reflection to write |
-| 02 | [Cleaning 75 years of team names](projects/02-cleaning-team-names/) | Finding values that don't belong (`%in%` / `isin` / `~`) | 🟡 Notebook ready, reflection to write |
+| 02 | [Cleaning 75 years of team names](projects/02-cleaning-team-names/) (Python **and R**) | Finding values that don't belong (`%in%` / `isin` / `~`) | 🟡 Notebook ready, reflection to write |
 | 03 | [Does shooting 3s win games?](projects/03-predicting-wins/) | Train/test split, linear regression, residuals, scoring on test data | 🟡 Notebook ready, reflection to write |
 
 ## Skills map
@@ -42,9 +42,10 @@ pip install -r requirements.txt
 jupyter notebook
 ```
 
-The notebooks download data from the NBA's public stats site through the
+The Python notebooks download data from the NBA's public stats site through the
 [`nba_api`](https://github.com/swar/nba_api) package and save it in `data/`.
 The data isn't committed to this repo.
+The R notebook in project 02 needs an R kernel with `data.table`, and reads the files the Python notebooks saved.
 
 ## Biggest takeaways
 <!-- Fill in at the end of the semester: your top 3 lessons. -->
@@ -55,7 +56,7 @@ The data isn't committed to this repo.
 ## What's next
 - [ ] Run projects 01–03 and write the reflections
 - [ ] Try a classification model (predict All-Star selections)
-- [ ] Redo one project fully in R
+- [x] Redo one project fully in R: [project 02 in R](projects/02-cleaning-team-names/cleaning_team_names_R.ipynb) (run it and compare with Python)
 
 ---
 *Data: NBA.com via `nba_api`. Not affiliated with the NBA or The Data Mine.*

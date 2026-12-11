@@ -18,8 +18,8 @@ I'm re-applying each one to something I care about: **basketball**.
 | # | Project | TDM skill it practices | Status |
 |---|---|---|---|
 | 01 | [The 3-point revolution](projects/01-three-point-revolution/) | Load data, group and average, plot a trend, filter rows | 🟡 Notebook ready, reflection to write |
-| 02 | [Cleaning 75 years of team names](projects/02-cleaning-team-names/) | Finding values that don't belong (`%in%` / `isin` / `~`) | ⚪ Planned |
-| 03 | [Does shooting 3s win games?](projects/03-predicting-wins/) | Train/test split, linear regression, residuals | ⚪ Planned |
+| 02 | [Cleaning 75 years of team names](projects/02-cleaning-team-names/) | Finding values that don't belong (`%in%` / `isin` / `~`) | 🟡 Notebook ready, reflection to write |
+| 03 | [Does shooting 3s win games?](projects/03-predicting-wins/) | Train/test split, linear regression, residuals, scoring on test data | 🟡 Notebook ready, reflection to write |
 
 ## Skills map
 
@@ -31,6 +31,7 @@ I'm re-applying each one to something I care about: **basketball**.
 | Cleaning: finding values outside an expected list | Data-cleaning project | 02 |
 | Working with AI assistants and checking their code | AI comparison project | All (see notes in each reflection) |
 | Train/test split, regression line, residuals | Intro to ML project | 03 |
+| Scoring a model on test data (R², RMSE), avoiding data leakage | New, learned for this repo | 03 |
 
 Also see the [R ↔ pandas cheat sheet](cheatsheets/r-vs-pandas.md) I built from switching between the two languages all semester.
 
@@ -52,7 +53,7 @@ The data isn't committed to this repo.
 3. …
 
 ## What's next
-- [ ] Finish projects 02 and 03
+- [ ] Run projects 01–03 and write the reflections
 - [ ] Try a classification model (predict All-Star selections)
 - [ ] Redo one project fully in R
 
